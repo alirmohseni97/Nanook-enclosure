@@ -6,8 +6,14 @@ The design supports the assembly of a single-board computer, sky camera, and ass
 
 ## Project files
 
-Geometry files and accompanying descriptions will be added to this repository.
+This repository contains six STL files for the original prototype enclosure and mounting parts.
 
+- Base.stl
+- Body.stl
+- Camera_Carrier_Smooth.stl
+- Dome_Clamp_Ring.stl
+- Grid_Tray.stl
+- Main_Lid.stl
 ## Author
 
 Alireza Mohseni
