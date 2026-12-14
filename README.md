@@ -18,3 +18,12 @@ This repository contains six STL files for the prototype enclosure and mounting 
 
 Alireza Mohseni
 Western University
+
+## License
+
+Copyright (c) 2026 Alireza Mohseni.
+
+The six STL design files are licensed under the CERN Open Hardware
+Licence Version 2 – Permissive (CERN-OHL-P-2.0).
+
+See [LICENSE](LICENSE) for the full terms and warranty disclaimer.
