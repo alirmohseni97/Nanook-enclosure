@@ -1,2 +1,14 @@
-# Nanook-enclosure
-CAD models and 3D-printable enclosure and mounting parts for the weather-monitoring and sky-camera prototype.
+# Nanook Enclosure
+
+Enclosure and mounting-part geometries developed for the original Nanook weather-monitoring and sky-camera prototype.
+
+The design supports the assembly of a single-board computer, sky camera, and associated components into an outdoor monitoring setup.
+
+## Project files
+
+Geometry files and accompanying descriptions will be added to this repository.
+
+## Author
+
+Alireza Mohseni
+Western University
