@@ -6,7 +6,7 @@ The design supports the assembly of a single-board computer, sky camera, and ass
 
 ## Project files
 
-This repository contains six STL files for the original prototype enclosure and mounting parts.
+This repository contains six STL files for the prototype enclosure and mounting parts.
 
 - Base.stl
 - Body.stl
